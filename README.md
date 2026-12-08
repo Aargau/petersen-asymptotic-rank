@@ -2,6 +2,8 @@
 
 Companion artifact repository for **Justin Bronder**, *A Sharp Four-Point $\mathrm{CAT}(0)$–Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank* (December 6, 2026).
 
+**Paper:** [arXiv:2612.10117](https://arxiv.org/abs/2612.10117) (cs.DM, cross-listed in math.CO).
+
 ## Main Results & Epistemic Scope
 
 - **Theorem 1 (Unconditional metric inequality — Lean 4 & exact rational verified):** For every 10-point pseudometric $P$ on the Petersen graph $K(5,2)$ obeying the Berg–Nikolaev four-point $\mathrm{CAT}(0)$ inequality and Zhou's copositive mass bound $J - 2P \in \mathcal{COP}_{10}$,
