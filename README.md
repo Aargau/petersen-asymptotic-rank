@@ -1,5 +1,7 @@
 # A Sharp Four-Point CAT(0)–Copositive Bound on the Petersen Graph
 
+[![Paperlane Lean: builds](https://pragyaangaur.dev/paperlane/lean/Aargau/petersen-asymptotic-rank.svg)](https://pragyaangaur.dev/paperlane/lean/Aargau/petersen-asymptotic-rank.html)
+
 Companion artifact repository for **Justin Bronder**, *A Sharp Four-Point $\mathrm{CAT}(0)$–Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank* (December 6, 2026).
 
 **Paper:** [arXiv:2612.10117](https://arxiv.org/abs/2612.10117) (cs.DM, cross-listed in math.CO).
